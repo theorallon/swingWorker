@@ -36,7 +36,7 @@ public class AulaSwingWorker extends JFrame {
     private void executarTarefa() {
         // Criamos uma instância anônima do SwingWorker
         // <String (Retorno final), Integer (Progresso parcial)>
-        SwingWorker<String, Integer> worker = new SwingWorker<>() {
+        SwingWorker<String, Integer> worker = new SwingWorker<String, Integer>() {
 
             @Override
             protected String doInBackground() throws Exception {
